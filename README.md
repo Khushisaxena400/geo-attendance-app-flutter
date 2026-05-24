@@ -42,4 +42,4 @@ Geo Attendance App is a location-based attendance tracking system that ensures s
 
 ## Authors
 
-- [Amrit Raj Vats](https://github.com/real-byte)
+- [Khushi Saxena](https://github.com/Khushisaxena400)
